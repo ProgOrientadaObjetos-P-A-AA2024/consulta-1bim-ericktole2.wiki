@@ -73,8 +73,9 @@ La implementación de clases, objetos y constructores en Python es fundamental e
 
 Dominar estos conceptos es crucial para desarrollar estructuras de datos robustas y reutilizables, mejorando la eficiencia y mantenibilidad de las aplicaciones en Python.
 
-
-
+Bibliografia
+https://parzibyte.me/blog/2019/06/30/clases-constructores-python-poo/
+https://aprendepython.es/core/modularity/oop/
 
 
 
